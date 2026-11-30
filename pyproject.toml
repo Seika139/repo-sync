@@ -3,7 +3,7 @@ name = "repo-sync"
 version = "0.3.0"
 description = "Sync local git repositories with GitHub remotes"
 requires-python = ">=3.12"
-dependencies = ["discord-notify", "pyyaml>=6.0"]
+dependencies = ["discord-notify", "pyyaml>=6.0.4"]
 
 [tool.uv.sources]
 discord-notify = { git = "https://github.com/Seika139/discord-notify.git", tag = "v0.3.0" }
@@ -49,7 +49,7 @@ strict = true
 dev = [
   "mypy>=2.4.1",
   "pytest>=9.2.0",
-  "ruff>=0.17.5",
-  "ty>=0.0.104",
-  "types-pyyaml>=6.0.12.20261113",
+  "ruff>=0.17.6",
+  "ty>=0.0.108",
+  "types-pyyaml>=6.0.12.20261122",
 ]
